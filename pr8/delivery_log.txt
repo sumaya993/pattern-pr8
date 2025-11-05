@@ -1,0 +1,4 @@
+Internal: заказ ORD-001 доставлен через ДильназDelivery.
+AdapterA: доставка ORD-002 через СумаяExpress.
+AdapterB: доставка ORD-003 через ЖеңісCargo.
+AdapterC: доставка ORD-004 через МадиярTrans.
